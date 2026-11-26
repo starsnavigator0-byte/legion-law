@@ -1313,13 +1313,33 @@ html, body { max-width: 100%; overflow-x: clip; }
     .service-card--case .service-link { width: auto; font-size: 12px; }
 }
 
-/* About section without specialist portrait */
-.intro-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0;
+/* About section: full-width single column */
+#about .intro-grid {
+    display: block;
+    width: 90%;
+    max-width: 1600px;
 }
-.intro-content {
+#about .intro-content {
     width: 100%;
-    max-width: 900px;
-    margin-inline: auto;
+    max-width: none;
+    margin: 0;
+    text-align: center;
+}
+#about .intro-content h2,
+#about .intro-content > p {
+    width: 100%;
+    max-width: none;
+}
+#about .section-label {
+    justify-content: center;
+}
+#about .intro-content h2 {
+    text-wrap: balance;
+}
+#about .intro-content > p {
+    font-size: clamp(15px, 1.25vw, 19px);
+}
+@media (max-width: 620px) {
+    #about .intro-grid { width: 90%; }
+    #about .intro-content h2 { font-size: clamp(28px, 7vw, 36px); }
 }
