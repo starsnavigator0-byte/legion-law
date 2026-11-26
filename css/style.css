@@ -1312,3 +1312,14 @@ html, body { max-width: 100%; overflow-x: clip; }
     .service-card--case h3 { font-size: 23px; }
     .service-card--case .service-link { width: auto; font-size: 12px; }
 }
+
+/* About section without specialist portrait */
+.intro-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+}
+.intro-content {
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+}
