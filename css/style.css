@@ -1313,33 +1313,9 @@ html, body { max-width: 100%; overflow-x: clip; }
     .service-card--case .service-link { width: auto; font-size: 12px; }
 }
 
-/* About section: full-width single column */
-#about .intro-grid {
-    display: block;
-    width: 90%;
-    max-width: 1600px;
-}
-#about .intro-content {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    text-align: center;
-}
-#about .intro-content h2,
-#about .intro-content > p {
-    width: 100%;
-    max-width: none;
-}
-#about .section-label {
-    justify-content: center;
-}
-#about .intro-content h2 {
-    text-wrap: balance;
-}
-#about .intro-content > p {
-    font-size: clamp(15px, 1.25vw, 19px);
-}
-@media (max-width: 620px) {
-    #about .intro-grid { width: 90%; }
-    #about .intro-content h2 { font-size: clamp(28px, 7vw, 36px); }
-}
+/* Single-column About section */
+#about > .about-wide { display: block; width: 91%; max-width: none; margin: 0 auto; }
+#about .intro-content { display: block; width: 100%; max-width: none; text-align: center; }
+#about .intro-content h2 { width: 100%; max-width: none; text-wrap: balance; }
+#about .intro-content > p { width: 100%; max-width: none; font-size: clamp(15px, 1.25vw, 19px); text-wrap: pretty; }
+#about .section-label { justify-content: center; }
